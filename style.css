@@ -1,0 +1,146 @@
+/* --- TEMA WARNA ESTETIK ---
+   Maroon Diraja: #5a0a0a
+   Krim Sutera: #faf7f2
+   Beige Pasir: #e0d8cc
+   -------------------------- */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif; /* Pastikan guna font yang bersih */
+    background-color: #faf7f2;
+    color: #443c3c;
+    overflow-x: hidden;
+}
+
+/* --- NAVIGASI MINIMALIS --- */
+.navbar {
+    background-color: rgba(250, 247, 242, 0.95);
+    backdrop-filter: blur(10px); /* Kesan kaca kabur */
+    width: 100%;
+    padding: 20px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(90, 10, 10, 0.1);
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #5a0a0a;
+    margin: 0 20px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    opacity: 0.6;
+}
+
+/* --- HERO SECTION (GAMBAR GUNUNG) --- */
+.header {
+    height: 85vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Tajuk di atas sedikit */
+    /* Membuat bentuk lengkungan di bawah gambar (Bentuk Estetik) */
+    clip-path: ellipse(150% 100% at 50% 0%);
+}
+
+.header-title {
+    margin-top: 60px;
+    font-size: clamp(50px, 8vw, 100px); /* Saiz responsif */
+    font-family: 'Brush Script MT', cursive;
+    color: white;
+    text-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    z-index: 2;
+}
+
+.person-img {
+    width: 420px;
+    position: absolute;
+    bottom: 0;
+    z-index: 3;
+    /* Bayang yang lebih lembut di belakang Rusdan */
+    filter: drop-shadow(0 -5px 15px rgba(0,0,0,0.2));
+}
+
+/* --- KOTAK KANDUNGAN DENGAN BENTUK BLOB --- */
+.box {
+    background: #e0d8cc;
+    padding: 60px;
+    margin: 100px auto;
+    width: 70%;
+    position: relative;
+    /* Bentuk kotak yang tidak sekata (Estetik) */
+    border-radius: 60px 20px 60px 20px;
+    box-shadow: 20px 20px 0px rgba(90, 10, 10, 0.05); /* Bayang keras di sisi */
+}
+
+/* Garisan Hiasan di tepi Kotak */
+.box::before {
+    content: "";
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    width: 100px;
+    height: 100px;
+    border-top: 5px solid #5a0a0a;
+    border-left: 5px solid #5a0a0a;
+}
+
+.box-title {
+    background: #5a0a0a;
+    color: white;
+    padding: 8px 25px;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    display: inline-block;
+    border-radius: 0 15px 15px 15px;
+}
+
+.section-title {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 60px;
+    color: #5a0a0a;
+    text-align: right;
+    margin-bottom: 10px;
+    opacity: 0.8;
+}/* --- GALERI GAMBAR DENGAN FRAME POLAROID --- */
+.gallery {
+    display: grid;
+    /* TUKAR DI SINI: Gunakan pixel (px) yang lebih kecil, contohnya 250px */
+    grid-template-columns: repeat(2, 250px); 
+    gap: 30px;
+    justify-content: center; /* Supaya gambar duduk tengah kotak */
+    margin-top: 30px;
+}
+
+.gallery-item {
+    background: white;
+    padding: 10px 10px 30px 10px; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transform: rotate(-2deg); 
+    transition: 0.4s ease;
+    /* TUKAR DI SINI: Hadkan lebar bingkai */
+    max-width: 250px; 
+}
+
+.gallery img {
+    width: 100%;
+    /* TUKAR DI SINI: Letakkan tinggi yang tetap supaya gambar tidak besar ke bawah */
+    height: 180px; 
+    object-fit: cover; 
+    display: block;
+}
+
+/* ---
